@@ -1,5 +1,3 @@
-# Bring Your Own Conférence
-
 Le format BYOC regroupe des conférences sélectionnées par des membres de l'équipe et regardé en commun à l'occasion d'un BBL interne.
 
 | date | titre | auteur | url |
