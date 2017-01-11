@@ -2,4 +2,4 @@ Le format BYOC regroupe des conférences sélectionnées par des membres de l'é
 
 | date | titre | auteur | url |
 | --- | --- | --- | --- |
-| 10/01/2016 | **The Value of Values** | Rich Hickey | https://www.youtube.com/watch?v=-6BsiVyC1kM 
+| 10/01/2016 | **The Value of Values** | Rich Hickey | [youtube](https://www.youtube.com/watch?v=-6BsiVyC1kM) |
